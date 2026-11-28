@@ -3,7 +3,7 @@
 <img src="https://github.com/unknownkrow/unknownkrow./blob/main/banner.webp">
 </p>
 <p align="center">
-  <a href="https://unknownkrow.straw.page"> strawpage </a> 𓅨𓅨𓅨𓅨𓅨𓅨  <a href="unknownkrow.atabook.org"> atabook </a>
+  <a href="https://unknownkrow.straw.page"> strawpage </a> 𓅨𓅨𓅨𓅨𓅨𓅨  <a href="https://unknownkrow.atabook.org"> atabook </a>
 </p>
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Courier+new&pause=1000&color=710000&width=660&lines=What+will+i+do+with+all+of+these+memories+now%3F" alt="verycoolanimatedtexttrust.." /></a>
