@@ -18,6 +18,11 @@
    <img align="left" height="100" width="200" src="https://github.com/unknownkrow/unknownkrow./blob/main/Inline.png">
   
 </p>
+ <br>
+ <br>
+ <br>
+ <br>
+ <br>
   <p color=710000>
     <i> <b> i like drawing, writing and reading. I am quite talkative once talked to, so don't be scared to interact with me. I am very friendly. I would love to talk to you. Basic DNI criteria, don't be rude. If you want to know more about me, you can check out my strawpage and / or atabook, ask me questions there or just tell me stuff.</i> </b>
   </p>
